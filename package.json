@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "node scripts/build-dist.mjs",
+    "build": "vitepress build blog-src && node scripts/build-dist.mjs",
     "blog:dev": "vitepress dev blog-src",
     "blog:build": "vitepress build blog-src",
     "blog:preview": "vitepress preview blog-src",
@@ -15,5 +15,8 @@
   "devDependencies": {
     "gray-matter": "^4.0.3",
     "vitepress": "^1.6.4"
+  },
+  "engines": {
+    "node": ">=18"
   }
 }

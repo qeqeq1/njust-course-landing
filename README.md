@@ -98,7 +98,17 @@ npm test
 
 ## 部署
 
-将所有文件上传至静态服务器即可。确保 `latest.json` 可通过 `https://your-cdn/latest.json` 访问。
+执行 `npm run build` 生成 `dist/`，把该目录上传至静态服务器即可。构建过程先由 VitePress 将 `blog-src/` 编译到 `blog/`，再由 `scripts/build-dist.mjs` 收集对外文件，服务端源码与项目配置不会进入发布产物。
+
+确保 `latest.json` 可通过 `https://your-cdn/latest.json` 访问。
+
+静态托管平台可按下表配置：
+
+| 配置项 | 值 |
+| --- | --- |
+| 安装命令 | `npm ci` |
+| 构建命令 | `npm run build` |
+| 输出目录 | `dist` |
 
 ## 许可证
 
