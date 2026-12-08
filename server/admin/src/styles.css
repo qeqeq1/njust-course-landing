@@ -1,0 +1,467 @@
+:root {
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Microsoft YaHei",
+    "Helvetica Neue", sans-serif;
+  color: #1d1d1f;
+}
+
+body {
+  margin: 0;
+  background: #f5f5f7;
+}
+
+.login-wrap {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.login-card {
+  width: 360px;
+  max-width: 100%;
+  border-radius: 16px;
+}
+
+.login-card h1 {
+  margin: 0 0 8px;
+  font-size: 22px;
+  letter-spacing: -0.02em;
+}
+
+.login-input {
+  margin-top: 12px;
+}
+
+.login-button {
+  width: 100%;
+  margin-top: 16px;
+}
+
+.login-error {
+  margin: 10px 0 0;
+  font-size: 13px;
+  color: #f56c6c;
+}
+
+.layout {
+  min-height: 100vh;
+}
+
+.aside {
+  background: #fff;
+  border-right: 1px solid #e8e8ed;
+  display: flex;
+  flex-direction: column;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+}
+
+.brand {
+  padding: 20px 20px 12px;
+  font-weight: 600;
+  font-size: 15px;
+  letter-spacing: -0.01em;
+}
+
+.app-row {
+  display: flex;
+  gap: 8px;
+  padding: 0 16px 10px;
+}
+
+.app-select {
+  flex: 1;
+  min-width: 0;
+}
+
+.menu {
+  border-right: none;
+  flex: 1;
+  overflow-y: auto;
+}
+
+.aside-actions {
+  padding: 8px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.aside-links {
+  display: flex;
+  gap: 8px;
+}
+
+.settings-button {
+  margin-left: 0 !important;
+}
+
+.full {
+  width: 100%;
+}
+
+.export-check {
+  margin-top: 28px;
+  padding-top: 20px;
+  border-top: 1px solid #f0f0f3;
+}
+
+.export-check h3 {
+  margin: 0 0 6px;
+  font-size: 16px;
+}
+
+.preflight-table {
+  margin: 14px 0 6px;
+}
+
+.preflight-issues {
+  margin: 0;
+  padding-left: 20px;
+  font-size: 13px;
+  color: #f56c6c;
+  line-height: 1.8;
+}
+
+.aside-foot {
+  padding: 12px 20px 20px;
+  border-top: 1px solid #f0f0f3;
+}
+
+.small {
+  font-size: 12px;
+  margin: 0 0 4px;
+}
+
+.main {
+  padding: 24px 28px 48px;
+}
+
+.editor {
+  max-width: 1080px;
+  margin: 0 auto;
+}
+
+.editor-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.editor-head h2 {
+  margin: 0;
+  font-size: 24px;
+  letter-spacing: -0.02em;
+}
+
+.muted {
+  margin: 6px 0 0;
+  font-size: 13px;
+  color: #86868b;
+  line-height: 1.5;
+}
+
+.head-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.editor-meta {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin: 10px 0 18px;
+  font-size: 13px;
+  color: #6e6e73;
+}
+
+.draft-note {
+  color: #b8860b;
+}
+
+.editor-form {
+  background: #fff;
+  padding: 20px 24px 4px;
+  border-radius: 14px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04), 0 8px 24px rgba(0, 0, 0, 0.05);
+}
+
+.field-help {
+  width: 100%;
+  font-size: 12px;
+  color: #909399;
+  line-height: 1.5;
+  margin-top: 2px;
+}
+
+.block-title {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.array-block {
+  border: 1px dashed #dcdfe6;
+  border-radius: 12px;
+  padding: 12px 16px 16px;
+  margin-bottom: 18px;
+  background: #fafafa;
+}
+
+.array-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 4px;
+}
+
+.array-empty {
+  margin: 8px 0;
+  font-size: 13px;
+  color: #a8abb2;
+}
+
+.array-item {
+  background: #fff;
+  border: 1px solid #ebeef5;
+  border-radius: 10px;
+  padding: 12px 14px 2px;
+  margin-top: 10px;
+}
+
+.array-item-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 12px;
+  color: #909399;
+  margin-bottom: 4px;
+}
+
+.array-index {
+  font-weight: 500;
+}
+
+.history {
+  margin-top: 24px;
+  background: #fff;
+  padding: 16px 20px;
+  border-radius: 14px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04), 0 8px 24px rgba(0, 0, 0, 0.05);
+}
+
+.history h3 {
+  margin: 0 0 12px;
+  font-size: 16px;
+}
+
+.publish-note {
+  margin-top: 14px;
+}
+
+.json-area textarea {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.json-error {
+  margin-top: 8px;
+  font-size: 13px;
+  color: #f56c6c;
+  white-space: pre-wrap;
+}
+
+.export-retry {
+  margin-top: 12px;
+}
+
+@media (max-width: 900px) {
+  .layout {
+    flex-direction: column;
+  }
+
+  .aside {
+    width: 100% !important;
+    height: auto;
+    position: static;
+    border-right: none;
+    border-bottom: 1px solid #e8e8ed;
+  }
+
+  .brand {
+    padding: 14px 16px 8px;
+  }
+
+  /* 手机端把分组菜单压成一行，分组标题隐藏，用分隔线区分 */
+  .menu {
+    display: block;
+    flex: none;
+    overflow-x: auto;
+    overflow-y: hidden;
+    white-space: nowrap;
+  }
+
+  .menu .el-menu-item-group {
+    display: inline-block;
+    vertical-align: top;
+  }
+
+  .menu .el-menu-item-group__title {
+    display: none;
+  }
+
+  .menu .el-menu-item-group ul {
+    display: inline-flex;
+  }
+
+  .menu .el-menu-item-group + .el-menu-item-group {
+    border-left: 1px solid #f0f0f3;
+    margin-left: 6px;
+    padding-left: 6px;
+  }
+
+  .menu .el-menu-item {
+    flex: 0 0 auto;
+    height: 44px;
+    line-height: 44px;
+    padding: 0 12px;
+  }
+
+  .aside-foot {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 8px 16px 12px;
+  }
+
+  .main {
+    padding: 16px;
+  }
+
+  .editor-form {
+    padding: 16px 16px 0;
+  }
+}
+
+/* ── 手机适配 ─────────────────────────────── */
+@media (max-width: 768px) {
+  .main {
+    padding: 12px 12px 40px;
+  }
+
+  .editor-head h2 {
+    font-size: 20px;
+  }
+
+  .head-actions {
+    width: 100%;
+    gap: 8px;
+  }
+
+  .head-actions .el-button {
+    margin-left: 0;
+    flex: 1 1 auto;
+  }
+
+  .editor-meta {
+    gap: 8px;
+    font-size: 12px;
+    margin: 8px 0 12px;
+  }
+
+  .editor-form {
+    padding: 14px 12px 0;
+  }
+
+  /* 两列栅格在手机上改为一列 */
+  .editor-form .el-row > .el-col {
+    flex: 0 0 100% !important;
+    max-width: 100% !important;
+  }
+
+  .editor-form .el-form-item {
+    margin-bottom: 14px;
+  }
+
+  .array-block {
+    padding: 10px 10px 12px;
+  }
+
+  .array-item {
+    padding: 10px 10px 0;
+  }
+
+  .array-item-head {
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .history {
+    padding: 12px;
+  }
+
+  .history h3 {
+    font-size: 15px;
+  }
+
+  /* 表格在窄屏缩小字号，横向滚动由 Element 自带 */
+  .el-table {
+    font-size: 12px;
+  }
+
+  .el-table .cell {
+    padding-left: 8px;
+    padding-right: 8px;
+  }
+
+  .el-dialog {
+    width: 94vw !important;
+    max-width: 94vw;
+    margin: 5vh auto 24px;
+  }
+
+  .el-dialog__body {
+    padding: 12px 14px;
+  }
+
+  .el-drawer.rtl,
+  .el-drawer.ltr {
+    width: 94vw !important;
+  }
+
+  .el-drawer__body {
+    padding: 12px 14px;
+  }
+
+  .el-message-box {
+    width: 90vw !important;
+    max-width: 90vw;
+  }
+
+  .aside-actions .el-button {
+    width: 100%;
+  }
+
+  .menu {
+    scrollbar-width: none;
+  }
+
+  .menu::-webkit-scrollbar {
+    display: none;
+  }
+
+  .login-card {
+    width: 100%;
+  }
+
+  .stat-card {
+    min-width: 45%;
+  }
+}

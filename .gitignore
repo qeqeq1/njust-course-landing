@@ -6,3 +6,9 @@ __pycache__/
 .DS_Store
 Thumbs.db
 .preview/
+node_modules/
+
+.workbuddy/
+server/data/
+server/dist/
+server/.env

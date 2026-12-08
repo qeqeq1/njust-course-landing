@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>梨课程博客</title>
+    <link>https://m.njust.store/blog/</link>
+    <description>梨课程的产品更新、使用说明与开发记录。</description>
+    <language>zh-CN</language>
+    <lastBuildDate>Mon, 30 Nov 2026 00:00:00 GMT</lastBuildDate>
+    <atom:link href="https://m.njust.store/blog/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>梨课程博客开张</title>
+      <link>https://m.njust.store/blog/posts/hello.html</link>
+      <guid isPermaLink="true">https://m.njust.store/blog/posts/hello.html</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <description>博客上线。之后的产品更新、使用说明与开发记录都发布在这里。</description>
+    </item>
+    <item>
+      <title>梨课程 v1.2.1 更新说明</title>
+      <link>https://m.njust.store/blog/posts/app-1-2-1.html</link>
+      <guid isPermaLink="true">https://m.njust.store/blog/posts/app-1-2-1.html</guid>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
+      <description>研讨室预约、下周课表变化提醒、全屏课表与成绩逐条勾选上线，同时修复课表分段显示、小组件状态与备注匹配等问题。</description>
+    </item>
+  </channel>
+</rss>

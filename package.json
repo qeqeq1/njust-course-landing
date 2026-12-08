@@ -1,0 +1,18 @@
+{
+  "name": "njust-course-landing",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "blog:dev": "vitepress dev blog-src",
+    "blog:build": "vitepress build blog-src",
+    "blog:preview": "vitepress preview blog-src",
+    "content:dev": "npm --prefix server run dev",
+    "content:import": "npm --prefix server run import",
+    "content:test": "npm --prefix server test",
+    "content:admin": "npm --prefix server run admin:dev"
+  },
+  "devDependencies": {
+    "gray-matter": "^4.0.3",
+    "vitepress": "^1.6.4"
+  }
+}
