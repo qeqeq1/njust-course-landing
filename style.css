@@ -1171,6 +1171,13 @@
             animation-delay: 210ms;
         }
 
+        /* 推广位接在同一序列末尾。填充模式用 backwards 而非 both，
+           动画结束后不再接管 transform，否则会压掉悬停的上移反馈 */
+        .hero .promo-banner {
+            animation: riseIn var(--dur-slow) var(--ease-out) backwards;
+            animation-delay: 260ms;
+        }
+
         @keyframes riseIn {
             from {
                 opacity: 0;
