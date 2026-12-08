@@ -299,6 +299,65 @@
             margin-bottom: 18px;
         }
 
+        /* ── 首屏推广位 ─────────────────────────── */
+        .promo-banner {
+            position: relative;
+            display: block;
+            max-width: 760px;
+            margin: 0 auto 26px;
+            border: 1px solid var(--border-l);
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: var(--shadow-card);
+            transition:
+                box-shadow var(--dur-base) var(--ease-standard),
+                transform var(--dur-base) var(--ease-standard);
+        }
+
+        .promo-banner picture {
+            display: block;
+        }
+
+        .promo-banner img {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+
+        .promo-tag {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            font-size: 11px;
+            line-height: 1;
+            letter-spacing: 0.02em;
+            color: #fff;
+            background: rgba(0, 0, 0, .42);
+            -webkit-backdrop-filter: blur(6px);
+            backdrop-filter: blur(6px);
+            border-radius: 5px;
+            padding: 4px 7px;
+        }
+
+        .promo-banner:focus-visible {
+            outline: 2px solid #06c;
+            outline-offset: 3px;
+        }
+
+        @media (hover: hover) and (pointer: fine) {
+            .promo-banner:hover {
+                transform: translateY(-2px);
+                box-shadow: var(--shadow-card-hover);
+            }
+        }
+
+        @media (max-width: 734px) {
+            .promo-banner {
+                margin-bottom: 20px;
+                border-radius: 16px;
+            }
+        }
+
         .hero .btn-group {
             justify-content: center;
             align-items: flex-start;
