@@ -3,6 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "build": "node scripts/build-dist.mjs",
     "blog:dev": "vitepress dev blog-src",
     "blog:build": "vitepress build blog-src",
     "blog:preview": "vitepress preview blog-src",
